@@ -1,0 +1,634 @@
+::selection {
+  background-color: #8e51ff;
+  color: white;
+}
+html{
+    scroll-behavior:smooth;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  /* font-family: "Exo 2", sans-serif; */
+  /* font-family: "Noto Sans", sans-serif; */
+  font-family: "Roboto", sans-serif;
+}
+.Navbar {
+  display: flex;
+  justify-content: space-between;
+  align-content: center;
+  width: 100%;
+  height: 75px;
+  padding: 0 300px;
+  background: #f5f3ff;
+  border-bottom: solid 1px #ddd6ff;
+  box-sizing: border-box;
+  position: fixed;
+  z-index: 99999999999;
+}
+.Navbar span {
+  font-size: 24px;
+  font-weight: 700;
+}
+.NavbarContent {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.Navbar i,
+.DJIFooterIcon i {
+  background-color: #8e51ff;
+  color: white;
+  border-radius: 10%;
+  height: 40px;
+  width: 40px;
+  padding: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.NavbarContent a {
+  text-decoration: none;
+}
+.NavbarLinks {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+.NavbarLinks a {
+  text-decoration: none;
+  color: #333333;
+}
+.FirstPageContent {
+  display: flex;
+  height: 100dvh;
+  align-items: center;
+  box-sizing: border-box;
+  padding: 25dvh 40dvh;
+  gap: 80px;
+}
+.FirstPageContentLeft {
+  position: relative;
+}
+.FirstPageContentLeft span {
+  position: absolute;
+  top: 8%;
+  left: 8%;
+  background-color: #8e51ff;
+  padding: 3px 15px;
+  border-radius: 10px;
+  color: white;
+}
+.FirstPageContent img {
+  width: 50dvh;
+  height: 50dvh;
+  border: #e0e3e7 solid 2px;
+  border-radius: 10%;
+  padding: 20px;
+}
+.FirstPageContentRight {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.Heading {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.FirstPageContentRight h1 {
+  font-size: 48px;
+}
+.FirstPageContentRight h1 span {
+  color: #8e51ff;
+}
+.FirstPageContentRight p {
+  font-size: 20px;
+}
+.Titles {
+  display: flex;
+  gap: 10px;
+}
+.Titles span {
+  background-color: #a684ff;
+  padding: 3px 15px;
+  color: white;
+  border-radius: 10px;
+}
+.Prices {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  align-items: center;
+}
+.Main {
+  font-weight: 700;
+  font-size: 36px;
+}
+.Old {
+  font-weight: 400;
+  font-size: 24px;
+  text-decoration: line-through;
+}
+.Save {
+  background-color: #ffe2e2;
+  padding: 3px 15px;
+  color: #e7000b;
+  border-radius: 10px;
+  border: solid #e7000b 2px;
+}
+.PurchaseButtons {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+.PurchaseButtons button {
+  padding: 20px;
+  border-radius: 25px;
+  font-size: 16px;
+}
+.AddToCart {
+  background-color: #8e51ff;
+  color: white;
+  border: none;
+}
+.AddToWishlist {
+  border: solid #d1d5dc;
+  background-color: white;
+}
+.TableSection,
+.WhatOurCustomersSaySection,
+.CompleteYourSetup {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 5% 10%;
+  gap: 50px;
+}
+.TableSection,
+.CompleteYourSetup {
+  background-color: #f7f5ff;
+}
+.TableSectionHeading {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.TableSectionHeading h2 {
+  font-size: 36px;
+  font-weight: 700;
+}
+.TableSectionHeading h2 span {
+  color: #8e51ff;
+}
+.TableSectionHeadingDefine {
+  font-size: 20px;
+}
+.ComparisonTable {
+  width: 80%;
+  padding: 50px;
+  background-color: white;
+  border: #d1d5dc solid 2px;
+  border-radius: 25px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+thead th {
+  border-bottom: 2px solid #d1d5dc;
+}
+thead tr,
+tfoot tr {
+  height: 80px;
+  font-weight: 700;
+  font-size: 18px;
+}
+thead tr span {
+  font-size: 14px;
+  font-weight: 400;
+}
+tbody tr {
+  height: 60px;
+  border-bottom: 1px solid #d1d5dc;
+}
+.SideHeader {
+  text-align: left;
+  width: 25%;
+}
+.Aqua {
+  color: #00b8db;
+}
+.DarkTeal {
+  color: #00bba7;
+}
+.Green {
+  color: #00c950;
+}
+.Orange {
+  color: #ff6900;
+}
+.Red {
+  color: #fb2c36;
+}
+.Turquoise {
+  color: #00a6f4;
+}
+.LightBlue {
+  color: #615fff;
+}
+.Blue {
+  color: #2b7fff;
+}
+.Gold {
+  color: #f0b100;
+}
+tfoot i {
+  color: #fdc700;
+}
+tbody span {
+  background-color: #8e51ff;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.TablePrices td {
+  font-size: 24px;
+  font-weight: 700;
+}
+.OurPrice {
+  font-size: 28px;
+  color: #7008e7;
+}
+.HighlightHorizontal {
+  background-color: #ede9fe;
+}
+thead .HighlightHorizontal {
+  border-top-left-radius: 25px;
+  border-top-right-radius: 25px;
+}
+tfoot .HighlightHorizontal {
+  border-bottom-left-radius: 25px;
+  border-bottom-right-radius: 25px;
+}
+.Gap {
+  gap: 10px;
+}
+thead tr span {
+  margin-top: 10px;
+  display: block;
+  color: #6a7282;
+}
+thead tr .HighlightHorizontal,
+thead tr .HighlightHorizontal span {
+  color: #7008e7;
+}
+.WinnerBox {
+  display: flex;
+  text-align: left;
+  width: 25%;
+  justify-content: center;
+  background-color: white;
+  padding: 25px;
+  border-radius: 25px;
+  gap: 20px;
+  align-items: center;
+  color: #00c950;
+}
+.WinnerBox i {
+  font-size: 25px;
+}
+.HeadingSpan {
+  font-weight: 700;
+  font-size: 18px;
+  color: #00a63e;
+}
+.RatingAndComments {
+  display: flex;
+  flex-direction: row;
+  gap: 50px;
+  padding: 0 150px;
+}
+.RatingsBox {
+  position: sticky;
+  align-self: flex-start;
+  top: 100px;
+
+  border: solid #e5e7eb 1px;
+  border-radius: 25px;
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.OurRating {
+  font-size: 60px;
+  font-weight: 700;
+  position: sticky;
+}
+.RatingBoxStars i {
+  font-size: 20px;
+  margin-left: 5px;
+}
+.InsideRatingBox {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.RatingBars {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.GreyBar {
+  position: relative;
+  width: 200px;
+  height: 10px;
+  background-color: #e5e7eb;
+  border-radius: 25px;
+  /* display: inline-block; */
+}
+.GoldBar78,
+.GoldBar15,
+.GoldBar5,
+.GoldBar1_5,
+.GoldBar0_5 {
+  position: absolute;
+  height: 10px;
+  border-radius: 25px;
+  background-color: #f0b100;
+}
+.GoldBar78 {
+  width: 156px;
+}
+.GoldBar15 {
+  width: 30px;
+}
+.GoldBar5 {
+  width: 10px;
+}
+.GoldBar1_5 {
+  width: 3px;
+}
+.GoldBar0_5 {
+  width: 1px;
+}
+.RatingRow {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.RatingBoxFooter {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 10px;
+}
+.RatingBoxFooterEnd {
+  font-size: 24px;
+  font-weight: 700;
+}
+.CommentsAndButton {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+.CommentBoxSection {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.CommentBox {
+  border: solid #e5e7eb 1px;
+  border-radius: 25px;
+  padding: 50px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.CommentBoxBannerLeft {
+  display: flex;
+  text-align: left;
+  gap: 20px;
+  align-items: center;
+}
+.CommentBox img {
+  width: 60px;
+  border-radius: 100px;
+  border: #a584fd solid 2px;
+}
+.CommentBoxBanner {
+  display: flex;
+  justify-content: space-between;
+}
+.CommentBannerLeftContent {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.BoldName {
+  font-weight: 700;
+  font-size: 20px;
+}
+.CommentBannerLeftContent i {
+  color: #fdc700;
+}
+.CommentBoxBannerRight {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.CommentBoxBannerRight span {
+  font-size: 14px;
+}
+.CommentBoxBanner span {
+  display: block;
+}
+.HighlightVerified {
+  background-color: #ede9fe;
+  padding: 3px 15px;
+  color: #5d0ec0;
+  border-radius: 10px;
+  font-size: 12px;
+}
+.CommentBox p {
+  font-size: 18px;
+  text-align: left;
+  line-height: 30px;
+}
+.LoadMoreReviews button {
+  height: 50px;
+  padding: 10px 30px;
+  border-radius: 25px;
+  font-size: 16px;
+  background-color: #8e51ff;
+  color: white;
+  border: none;
+  font-weight: 600;
+}
+.ProductRecommendation {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  padding: 0 10%;
+}
+.ProductBox {
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  padding: 24px;
+  width: 25%;
+  border-radius: 25px;
+  gap: 10px;
+  border: #e5e7eb solid 2px;
+  text-align: left;
+}
+.ProductImage {
+  position: relative;
+}
+.ProductImage img {
+  width: 100%;
+  border-radius: 25px;
+}
+.ProductType {
+  position: absolute;
+  top: 6%;
+  left: 6%;
+  padding: 3px 10px;
+  border-radius: 10px;
+  color: white;
+  font-size: 14px;
+}
+.ProductName {
+  font-size: 20px;
+  font-weight: 700;
+}
+.ProductBoxPriceAndButton {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.ProductBoxPrice {
+  font-size: 24px;
+  font-weight: 700;
+}
+.ProductBoxPriceAndButton button {
+  padding: 10px 15px;
+  border-radius: 25px;
+  font-size: 16px;
+  background-color: #8e51ff;
+  color: white;
+  border: none;
+  font-weight: 600;
+}
+.TurquoiseBackground {
+  background-color: #00bba7;
+}
+.GreenBackground {
+  background-color: #00c950;
+}
+.AquaBackground {
+  background-color: #00b8db;
+}
+.OrangeBackground {
+  background-color: #ff6900;
+}
+.ViewAllAccessories button {
+  height: 50px;
+  padding: 10px 30px;
+  border-radius: 25px;
+  font-size: 16px;
+  background-color: white;
+  color: #8e51ff;
+  border: #8e51ff solid 2px;
+  font-weight: 600;
+}
+.RecommendationsAndButton {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+.Footer {
+  background-color: #101828;
+  min-height: 450px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 64px 0 32px 0;
+  color: white;
+}
+.FooterUpperBox {
+  display: flex;
+  flex-direction: row;
+}
+.DJIFooterIcon {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+
+.FirstFooterUpperBoxChild {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 30%;
+  padding: 30px;
+}
+.DJIName {
+  font-size: 24px;
+  font-weight: 700;
+}
+.Footer a {
+  text-decoration: none;
+  color: #5f94af;
+  display: block;
+  line-height: 30px;
+}
+.FirstFooterUpperBoxChild p {
+  font-size: 16px;
+  line-height: 26px;
+}
+.FooterTitles {
+  font-weight: 700;
+  font-size: 16px;
+}
+.SocialMediaButtons {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  font-size: 20px;
+}
+.SocialMediaButtons a {
+  color: white;
+  background-color: #1e2939;
+  padding: 8px;
+  border-radius: 5px;
+}
+.Footer hr {
+  color: white;
+}
+.SecondFooterLowerBoxChild {
+      width:70%;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+}
+hr {
+    border:none;
+    height:1px;
+    background-color:#374151; 
+}
+.FooterBottomContent {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.FooterBottomContent i{
+  font-size: 30px;
+}
